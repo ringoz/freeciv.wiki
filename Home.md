@@ -1,3 +1,3 @@
 Welcome to the Freeciv Go wiki!
 
-- [Privacy policy](./Privacy-policy)
+- [Privacy Policy](./Privacy-policy)
