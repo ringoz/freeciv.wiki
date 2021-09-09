@@ -1,1 +1,1 @@
-Welcome to the freeciv wiki!
+Welcome to the Freeciv Go wiki!
